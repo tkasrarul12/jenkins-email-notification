@@ -47,15 +47,15 @@ pipeline {
            )
 
       failure {
-          eamilext(
-               subject: ""FAILED: Job '${JOB_NAME} [${BUILD_NUMBER}]'",
+          emailext(
+               subject: "FAILED: Job '${JOB_NAME} [${BUILD_NUMBER}]'",
                body: """
                     <p>Build Failed</p>
                     <p>Job: ${JOB_NAME}</p>
                     <P>Build Number: ${BUILD_NUMBER}</p>
                     <p>Please check Jenkins logs.</p>
                   """,
-                  mimeType: 'text/html'
+                  mimeType: 'text/html',
                   to: 'trainerbhopal10@gmail.com'
             )
     }
