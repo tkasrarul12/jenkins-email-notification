@@ -45,6 +45,7 @@ pipeline {
                 mimeType: 'text/html',
                 to: 'trainerbhopal10@gmail.com'
            )
+    }
 
       failure {
           emailext(
